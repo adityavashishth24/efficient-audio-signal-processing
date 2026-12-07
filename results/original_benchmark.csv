@@ -1,0 +1,4 @@
+method,seconds,milliseconds
+Direct convolution,0.0682,68.2
+FFT-based convolution,0.0264,26.4
+Overlap-and-add convolution,0.0200,20.0
