@@ -1,0 +1,4 @@
+Method,Median_Runtime_ms,Max_Absolute_Error
+Direct,2.9075,1.38777878078145e-16
+FFT,0.4905,1.38777878078145e-16
+Overlap-add,0.5394,1.94289029309402e-16
